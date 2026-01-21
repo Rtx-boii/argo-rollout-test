@@ -1,0 +1,17 @@
+replicaCount: 2
+
+image:
+  repository: nginx
+  tag: "1.25"
+
+rollout:
+  enabled: true
+
+  canary:
+    enabled: false  
+
+    steps:
+      - setWeight: 20
+      - pause: { duration: 60 }
+      - setWeight: 50
+      - pause: { duration: 60 }
