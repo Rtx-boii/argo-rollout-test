@@ -1,0 +1,16 @@
+apiVersion: v2
+name: argo-rollout-test
+description: Helm chart for deploying an application using Argo Rollouts with optional canary strategy
+type: application
+
+version: 0.1.0
+appVersion: "1.0.0"
+
+
+
+maintainers:
+  - name: Nilessh P.
+    email: klrahul895@gmail.com
+
+sources:
+  - https://github.com/Rtx-boii/argo-rollout-test
